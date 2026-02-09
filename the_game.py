@@ -6,7 +6,7 @@ print("Starting game challenge...")
 
 game = challenge.client(ip_address="cybergame.dk", port=29594)
 game.login("vich1000","ITSI-F26")
-"""
+
 # Question 0 start
 ch_num = 0
 print(f"Answering {ch_num}")
@@ -342,7 +342,7 @@ def answer25(sha):
 game.answer(ch_num, answer25(game.data(ch_num)))
 # Question 25 end
 
-
+"""
 # Question 26 start
 ch_num = 26
 print(f"Answering {ch_num}")
@@ -357,10 +357,12 @@ def answer26(data):
     #    ("jan","08","08","2014"),
     #    ("barcelona","fodbold")
     #]
+    
+    # Not done yet.
 
-#game.answer(ch_num, answer26(game.data(ch_num)))
+game.answer(ch_num, answer26(game.data(ch_num)))
 # Question 26 end
-
+"""
 
 # Question 27 start
 ch_num = 27
@@ -446,9 +448,8 @@ def answer32(s):
 
 game.answer(ch_num, answer32(game.data(ch_num)))
 # Question 32 end
+
 """
-
-
 # Question 33 start
 ch_num = 33
 print(f"Answering {ch_num}")
@@ -460,6 +461,7 @@ def calc(n):
     return y
 
 def answer33(s):
+    # Not done yet.
     last_move = ""
     count = 0
     floor = 0
@@ -510,6 +512,7 @@ def answer33(s):
 
 game.answer(ch_num, answer33(game.data(ch_num)))
 # Question 33 end
+"""
 
 
 
